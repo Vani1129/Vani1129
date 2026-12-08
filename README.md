@@ -15,7 +15,13 @@
 </h1>
 
 <!-- Short Introduction Section -->
-<h2 align="center">I'm Pooja Rai — Software Developer & Cloud Enthusiast</h2>
+<h2 align="center">
+  I'm Pooja Rai — Software Developer | Python & Django | React.js
+</h2>
+
+<p align="center">
+  🚀 Building scalable web applications and turning ideas into reality.
+</p>
 
 <p align="center">🚀 Turning coffee into code since 2023</p>
 
