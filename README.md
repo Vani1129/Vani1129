@@ -23,9 +23,26 @@
 
 ### About Me
 
-I’m a Master’s student in Software Engineering at **Monark University**, deeply immersed in cloud technologies, Python, and everything in between. My journey combines academia with hands-on experience, propelling me toward delivering exceptional software solutions.
 
-- 🌱 **Currently learning**: Python, Cloud Computing
+<!-- About Me -->
+<h3 align="left">💫 About Me</h3>
+
+<p align="left">
+  I'm a Software Developer with <strong>3 years of professional experience</strong>
+  in building dynamic, scalable, and user-friendly web applications.
+  I specialize in backend development using <strong>Python and Django</strong>
+  and frontend development using <strong>React.js</strong>.
+</p>
+
+- 💻 **Experience:** 3+ years in software development
+- 🐍 **Backend:** Python, Django, REST APIs
+- ⚛️ **Frontend:** React.js, JavaScript, HTML, CSS
+- 🗄️ **Database:** MySQL
+- 🔧 **Tools & Technologies:** Git, GitHub, VS Code
+- ☁️ **Interests:** Cloud Computing, Application Development & System Design
+- 🚀 **Passionate about:** Building scalable applications, solving real-world problems, and continuously learning new technologies.
+
+
 - 💡 **Goals**: To become a skilled and satisfied developer
 - 🎯 **Fun Fact**: "Did you know? Developers possess a unique ability: they magically convert coffee into code, one cup at a time! ☕✨💻"
 
